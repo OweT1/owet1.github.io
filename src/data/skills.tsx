@@ -50,14 +50,22 @@ export const skills: Skill[] = [
       {
         skillSubCategory: "Large Language Models (LLM)",
         skillSubNames: [
-          "Transformers",
-          "HuggingFace",
+          "LangGraph",
+          "LangChain",
+          "RAG",
+          "LLM-as-a-judge",
+          "MCP",
+          "DeepEval",
           "OpenRouter",
           "LiteLLM",
+          "Transformers",
+          "HuggingFace",
           "Ollama",
-          "LangChain",
-          "LangGraph",
         ],
+      },
+      {
+        skillSubCategory: "Backend & Web",
+        skillSubNames: ["Spring Boot", "FastAPI", "Express", "Playwright"],
       },
       {
         skillSubCategory: "Data Visualisation",
@@ -69,7 +77,7 @@ export const skills: Skill[] = [
       },
       {
         skillSubCategory: "Testing",
-        skillSubNames: ["Pytest", "DeepEval"],
+        skillSubNames: ["Pytest"],
       },
     ],
   },
@@ -80,7 +88,9 @@ export const skills: Skill[] = [
       {
         skillSubCategory: "Databases",
         skillSubNames: [
-          "Postgres",
+          "MySQL",
+          "PostgreSQL",
+          "Snowflake",
           "SQLAlchemy",
           "Alembic",
           "MongoDB",
@@ -103,8 +113,22 @@ export const skills: Skill[] = [
         skillSubNames: ["Git"],
       },
       {
-        skillSubCategory: "Containerisation",
-        skillSubNames: ["Docker", "Kubernetes"],
+        skillSubCategory: "Containerisation & CI/CD",
+        skillSubNames: ["Docker", "Kubernetes", "GitHub Actions"],
+      },
+    ],
+  },
+  {
+    id: 5,
+    skillCategory: "Cloud & Certifications",
+    skillNames: [
+      {
+        skillSubCategory: "Cloud & Data Platforms",
+        skillSubNames: ["GCP", "Azure", "Databricks"],
+      },
+      {
+        skillSubCategory: "Certification",
+        skillSubNames: ["Google Cloud Certified Professional Machine Learning Engineer"],
       },
     ],
   },

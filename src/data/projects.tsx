@@ -8,12 +8,20 @@ interface Project {
 
 export const projects: Project[] = [
   {
+    id: 5,
+    title: "TelePromos",
+    description:
+      "Telegram Mini App for discovering Singapore promotion deals on an interactive map, with 100+ deals listed within days of running. Automates Instagram ingestion with LLM-based extraction, deduplication, geocoding, and brand-based location discovery via Google Text Search, served through GeoJSON APIs with bounding-box and active-date filtering.",
+    link: "https://github.com/OweT1/fooglemaps",
+    tags: ["React", "TypeScript", "FastAPI", "PostGIS", "Fly.io"],
+  },
+  {
     id: 1,
     title: "Job Finder",
     description:
-      "Telegram bot that monitors job listings matching a user's profile and ranks them by relevance using LLM-based scoring, with run history persisted in Postgres.",
+      "Fully automated job aggregation pipeline that scrapes, classifies, and routes 100+ tech roles daily to targeted Telegram channels using LLM-based categorization. Productionised with exponential-backoff retries, structured logging, and CI checks, sustaining more than 95% successful hourly runs with 10+ active daily users.",
     link: "https://github.com/OweT1/jobs-are-the-way",
-    tags: ["Telegram", "OpenRouter", "Postgres", "Alembic"],
+    tags: ["GitHub Actions", "OpenRouter", "Postgres", "Alembic"],
   },
   {
     id: 2,

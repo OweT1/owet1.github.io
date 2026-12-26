@@ -24,8 +24,12 @@ export const experiences: Experience[] = [
     start_date: "Jun 2026",
     end_date: "Present",
     description: [
-      "Contributed full-stack to the Card Finder application (Java Spring Boot, React/TypeScript, MySQL) for ~5,000 daily customer visits, building search functionality and mobile-responsive UI while supporting rollout from single-market to 3-market deployment",
-      "Won 1st place (out of 5 teams) at Visa's internal hackathon with VisaQuest, a gamified cashback rewards platform for cardholders; designed the backend microservices architecture, integrating 5+ internal Visa APIs",
+      "Optimised analytical query performance in MySQL: precomputed aggregates and background rollups cut queries that previously timed out after 3+ minutes to 1–2 seconds, and removing redundant B-Tree indexes cut query latency from 6s to 2s and storage by 10%",
+      "Reduced the AI marketing agent’s average action runtime by 80% (used by the core marketing team for research, client briefs and internal data retrieval); made long-running research asynchronous with a progress UI and polling endpoint for one-shot workflow completion",
+      "Extended the analytics data model to resolve issuers with multiple identifiers across countries, covering 500+ issuers across 200+ countries with historical backfills; using a virtual filesystem over segment data so agents can run grep and ls, making file search easier than querying MySQL",
+      "Built internal data tooling: a management page for 10+ MySQL tables (ingestion-gap visibility, backfills with job-status tracking, partition cleanup) replacing ad-hoc production SQL and saving ~1 hour/day, and a Playwright pipeline syncing agent configuration between the agent library and our repository, with config checks across 30+ agents and 20 agent conversation-flow regression tests, to prevent drift across 10+ concurrent developers",
+      "Contributed full stack to the Card Finder application (Java Spring Boot, React/TypeScript, MySQL), serving 10,000+ daily visits; owned the data layer for the 3-market rollout (en-US, en-SA, en-AR), with migration and validation scripts verified across environments",
+      "Built GitHub Actions CI/CD across 10+ repositories, running unit and integration tests on every pull request to catch failures before merge",
     ],
   },
   {
@@ -36,10 +40,9 @@ export const experiences: Experience[] = [
     start_date: "Jan 2026",
     end_date: "May 2026",
     description: [
-      "Architected a high-fidelity PDF-to-Markdown extraction pipeline achieving >90% extraction accuracy and cutting end-to-end pipeline runtime by 50%, enabling downstream Q&A use cases for the investment team",
-      "Automated manual labelling of investment documents using a LangGraph multi-agent workflow, achieving >90% classification accuracy and eliminating hours of analyst labelling effort",
-      "Evaluated RAG performance on the department's internal LLM chatbot using LLM-as-a-judge methodology (Atomic Facts + Context Retrieval), surfacing actionable gaps in retrieval quality",
-      "Contributed to department's internal Analytics Library, delivering features adopted across 10 team members; supported Databricks migration to consolidate team workflows",
+      "Architected a high-fidelity PDF-to-Markdown extraction pipeline achieving more than 90% extraction accuracy and cutting end-to-end pipeline runtime by 50%, enabling downstream Q&A use cases for the investment team",
+      "Automated manual labelling of investment documents using a LangGraph multi-agent workflow, achieving more than 90% classification accuracy and eliminating hours of analyst labelling effort",
+      "Evaluated RAG performance on the department's context retrieval tool using LLM-as-a-judge methodology (Atomic Facts + Context Retrieval), surfacing actionable gaps in retrieval quality",
     ],
   },
   {
@@ -51,9 +54,9 @@ export const experiences: Experience[] = [
     end_date: "Dec 2025",
     description: [
       "Designed and shipped 2 production LLM tools serving ~1,000 internal users: a slide-generation tool (~700 users) and a financial metrics retrieval tool (~300 users) querying EV, EBITDA, and P/E ratios from Snowflake via dynamic SQL generation",
-      "Reduced metadata extraction latency by >50% (20s → <10s) through prompt decomposition and async processing, improving responsiveness for production workloads",
+      "Reduced metadata extraction latency by more than 50% (20s to less than 10s) through prompt decomposition and async processing, improving responsiveness for production workloads",
       "Benchmarked 3 semantic retrieval systems (OpenAI File Search, Snowflake Cortex, Azure AI Search) across latency, Recall@5, and cost, producing a decision framework for production adoption",
-      "Built a Neo4j knowledge graph POC to model entity relationships and enable multi-hop document retrieval, extending the retrieval system beyond flat vector search",
+      "Built a Neo4j knowledge graph POC to model entity relationships and enable multi-hop document retrieval",
     ],
   },
   {
@@ -64,7 +67,7 @@ export const experiences: Experience[] = [
     start_date: "May 2025",
     end_date: "Aug 2025",
     description: [
-      "Built LLM-based evaluation pipelines to audit call centre transcripts against regulatory compliance guidelines at scale (thousands of transcripts), achieving >90% agreement with human reviewers and reducing manual audit burden",
+      "Built LLM-based evaluation pipelines to audit call centre transcripts against regulatory compliance guidelines at scale (thousands of transcripts), achieving more than 95% agreement with human reviewers and reducing manual audit burden",
       "Engineered 3 structured prompt workflows for Claude and Gemini, iterating on evaluation rubrics and negative sampling to improve recall on non-compliant transcript detection",
       "Conducted multimodal Speech-to-Text experiments with Gemini to improve upstream transcript quality, reducing transcription error rate for downstream NLP evaluation pipelines",
     ],

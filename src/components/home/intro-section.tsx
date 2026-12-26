@@ -48,7 +48,7 @@ export function IntroSection() {
           variants={textItem}
           className="text-sm font-semibold uppercase tracking-widest text-brand"
         >
-          B.Sc. (Hons) Data Science &amp; Analytics · NUS
+          B.Sc. (Hons, Highest Distinction) Data Science &amp; Analytics · NUS
         </motion.p>
 
         <motion.h1
@@ -62,8 +62,8 @@ export function IntroSection() {
           variants={textItem}
           className="text-lg md:text-xl text-ink-muted leading-relaxed max-w-lg mx-auto md:mx-0"
         >
-          Data and Machine Learning Engineer with hands-on industry experience at
-          GIC, Temasek, and DBS. I build scalable, data-driven systems from LLM
+          Data Engineer at Visa with hands-on industry experience at GIC,
+          Temasek, and DBS. I build scalable, data-driven systems from LLM
           pipelines to optimisation tools.
         </motion.p>
 
